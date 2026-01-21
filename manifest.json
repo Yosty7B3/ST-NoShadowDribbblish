@@ -1,0 +1,14 @@
+{
+    "name": "NoShadowDribbblish",
+    "version": "1.0.0",
+    "author": "IceFog72 / Guinevere Port by Yosty7B3",
+    "note": "Guinevere-UI version. Requires JustThemeCss.css and BigCharImgInChat.css in the theme_folder as this file.",
+    "theme_folder": "SillyTavern/data/default-user/extensions/Guinevere-UI-Extension/themes/NoShadow",
+    "files_required": "manifest.json, JustThemeCss.css, BigCharImgInChat.css",
+    "files": {
+        "css": [
+            "JustThemeCss.css",
+            "BigCharImgInChat.css"
+        ]
+    }
+}
